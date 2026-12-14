@@ -19,3 +19,7 @@ dashboard executivo em produção.
 ### Stack
 
 Power BI · DAX · Power Query · SQL Server · MySQL · Python · Pentaho · n8n · Power Automate · Selenium · Docker · Cloudflare
+
+### Contato
+
+[LinkedIn](https://www.linkedin.com/in/dadosbi-luisfjacovine/)
