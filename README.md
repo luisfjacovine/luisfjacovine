@@ -14,7 +14,7 @@ dashboard executivo em produção.
 - [Métricas de confiabilidade que medem certo](https://luisfjacovine.github.io/projetos/metricas-confiabilidade/): MTBF por número de série e demais métricas de manutenção em DAX.
 - [Atualização automática de preços num ERP](https://luisfjacovine.github.io/projetos/precos-erp-autopecas/): Python, SQL e Selenium; metade do tempo e 6 meses sem erros.
 - [SEO para uma empresa de engenharia](https://luisfjacovine.github.io/projetos/seo-empresa-engenharia/): +151% de cliques vindos do Google em seis meses.
-- [Agentes de IA com papéis e permissões](https://luisfjacovine.github.io/projetos/agentes-de-ia/): bases de conhecimento operadas por agentes, com aprovação humana.
+- [Agentes de IA dentro de uma agência de social media](https://luisfjacovine.github.io/projetos/agentes-de-ia/): base de conhecimento e time de agentes com papéis definidos, sem misturar a voz dos clientes e com aprovação humana.
 
 ### Stack
 
